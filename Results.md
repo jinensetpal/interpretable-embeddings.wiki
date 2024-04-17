@@ -1,0 +1,9 @@
+# Hyperparameter Tuning (Test Accuracy)
+| Hidden Size\Encoder | AutoEncoder<br>(Offline) | AutoEncoder<br>(Online) | VAE<br>(Offline) | VAE<br>(Online) | PCA | UMAP | Diffusion Maps | t-SNE |
+|---|---|---|---|---|---|---|---|---|
+| 768 |  |  |  |  |  |  |  |  |
+| 512 |  |  |  |  |  |  |  |  |
+| 384 |  |  |  |  |  |  |  |  |
+| 96 |  |  |  |  |  |  |  |  |
+| 48 |  |  |  |  |  |  |  |  |
+| 12 |  |  |  |  |  |  |  |  |
