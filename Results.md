@@ -2,7 +2,7 @@
 | Hidden Size\Encoder | AutoEncoder<br>(Offline) | AutoEncoder<br>(Online) | VAE<br>(Offline) | VAE<br>(Online) | PCA | UMAP | Diffusion Maps | t-SNE |
 |---|---|---|---|---|---|---|---|---|
 | 768 |  |  |  |  |  |  |  |  |
-| 512 |  |  |  |  |  |  |  |  |
+| 512 |  | 99.076% |  |  |  |  |  |  |
 | 384 |  |  |  |  |  |  |  |  |
 | 96 |  |  |  |  |  |  |  |  |
 | 48 |  |  |  |  |  |  |  |  |
